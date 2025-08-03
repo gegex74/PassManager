@@ -1,0 +1,18 @@
+# Ignore Python virtual environment
+.venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE/editor files
+.idea/
+
+# Ignore specific files
+lock.ico
+pass.db
+
+# Ignore system files
+.DS_Store
